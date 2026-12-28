@@ -1,0 +1,6 @@
+{
+  "name": "سامانه جامع اطلاعاتی دیده‌بان",
+  "description": "سیستم پیشرفته فرماندهی اطلاعاتی و امنیتی با قابلیت مدیریت پرونده‌ها، تحلیل شبکه و اهداف ۱۴۰۴",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
